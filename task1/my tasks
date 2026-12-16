@@ -1,0 +1,23 @@
+def main():
+    my_tasks = []
+
+    while True:
+        print("\n1. Add task\n2. View tasks\n3. Exit")
+        choice = input("Choose: ")
+
+        if choice == "1":
+            task = input("Enter task: ")
+            my_tasks.append(task)
+            print("Task added!")
+        elif choice == "2":
+            if not my_tasks:
+                print("No tasks yet.")
+            for i, task in enumerate(my_tasks, start=1):
+                print(f"{i}. {task}")
+        elif choice == "3":
+            break
+        else:
+            print("Invalid choice.")
+
+if __name__ == "__main__":
+    main()
